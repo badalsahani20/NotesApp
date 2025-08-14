@@ -1,0 +1,476 @@
+/* 🌸 Pink Princess Theme 🌸 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Comic Sans MS', 'Marker Felt', 'Arial Rounded MT Bold', cursive;
+}
+
+/* ✨ Magical Main Container ✨ */
+main {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: linear-gradient(135deg, #fff0f5 0%, #fce4ff 100%);
+    border-radius: 25px;
+    box-shadow:
+            0 5px 15px rgba(255, 105, 180, 0.2),
+            0 0 0 10px #fff,
+            0 0 0 12px #ffb6c1;
+    position: relative;
+    overflow: hidden;
+}
+
+main::before {
+    content: "";
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    width: 50px;
+    height: 50px;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23ff69b4"><path d="M12 2.5c1.5 0 3 1 4 2 1-1 2.5-2 4-2 2.5 0 4 1.5 4 4 0 4-8 10-8 10S4 10.5 4 6.5c0-2.5 1.5-4 4-4 1.5 0 3 1 4 2 1-1 2.5-2 4-2z"/></svg>');
+    background-size: contain;
+    opacity: 0.3;
+    animation: floatHearts 8s ease-in-out infinite;
+}
+
+@keyframes floatHearts {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-20px) rotate(10deg); }
+}
+
+/* 🎀 Form Styles 🎀 */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+/* 🔍 Search Input */
+input[type="text"]:first-of-type {
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23ff69b4"><path d="M15.5 14h-.8l-.3-.3c1-1.1 1.6-2.6 1.6-4.2C16 6.5 13.5 4 10.5 4S5 6.5 5 9.5 7.5 15 10.5 15c1.6 0 3-.6 4.2-1.6l.3.3v.8l5 5 1.5-1.5-5-5zm-5 0C8 14 6 12 6 9.5S8 5 10.5 5 15 7 15 9.5 13 14 10.5 14z"/></svg>');
+    background-position: 15px center;
+    background-repeat: no-repeat;
+    padding-left: 45px;
+    background-size: 20px;
+}
+
+/* 💝 Input Fields */
+input[type="text"],
+textarea {
+    padding: 12px 15px;
+    border: 2px solid #ffb6c1;
+    border-radius: 15px;
+    font-size: 1rem;
+    background-color: rgba(255, 255, 255, 0.8);
+    transition: all 0.3s ease;
+    box-shadow: inset 0 2px 5px rgba(0,0,0,0.05);
+}
+
+input[type="text"]:focus,
+textarea:focus {
+    outline: none;
+    border-color: #ff69b4;
+    box-shadow:
+            0 0 0 3px rgba(255, 105, 180, 0.2),
+            inset 0 2px 5px rgba(0,0,0,0.05);
+}
+
+/* ✏️ Textarea */
+textarea {
+    min-height: 120px;
+    resize: vertical;
+    background-image: linear-gradient(#fff 29px, #f0e1ff 1px);
+    background-size: 100% 30px;
+    line-height: 30px;
+}
+
+/* 🎀 Submit Button */
+button[type="submit"] {
+    padding: 12px 25px;
+    background: linear-gradient(45deg, #ff69b4, #ff8fab);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(255, 105, 180, 0.3);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    position: relative;
+    overflow: hidden;
+}
+
+button[type="submit"]:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(255, 105, 180, 0.4);
+}
+
+
+button[type="submit"]:active {
+    transform: translateY(1px);
+}
+
+/* 💌 Note Cards */
+.note-card {
+    background: white;
+    border-radius: 15px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 5px 15px rgba(255, 182, 193, 0.2);
+    border: 2px solid #ffd6e7;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.note-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(255, 182, 193, 0.3);
+}
+
+.note-card::before {
+    content: "";
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 30px;
+    height: 30px;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23ffb6c1"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/></svg>');
+    opacity: 0.3;
+}
+
+/* 🌟 Note Title */
+.note-title {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #d14d8b;
+    margin-bottom: 0.5rem;
+    display: inline-block;
+    position: relative;
+    padding-bottom: 5px;
+}
+
+.note-title::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, #ff69b4, #ff8fab);
+    border-radius: 3px;
+}
+
+/* ✨ Note Content */
+.note-content {
+    color: #8a4d76;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+    padding-left: 10px;
+    border-left: 3px dotted #ffb6c1;
+}
+
+/* 🛍️ Action Buttons */
+.note-actions {
+    display: flex;
+    gap: 10px;
+    /margin-top: 10px;
+}
+
+/*.pin-btn {*/
+/*    background: transparent;*/
+/*    border: none;*/
+/*    cursor: pointer;*/
+/*    font-size: 1.2rem;*/
+/*    padding: 5px;*/
+/*    border-radius: 50%;*/
+/*    transition: all 0.3s ease;*/
+/*    width: 32px;*/
+/*    height: 32px;*/
+/*    display: flex;*/
+/*    align-items: center;*/
+/*    justify-content: center;*/
+/*}*/
+
+/*.pin-btn {*/
+/*    color: #ccc; !* Light gray *!*/
+/*    transform: rotate(0deg);*/
+/*}*/
+
+.pin-btn.pinned {
+    background: rgba(255, 215, 0, 0.2); /* Gold highlight */
+    color: #ffd700; /* Gold color */
+    transform: rotate(45deg);
+    animation: pinGlow 1.5s infinite alternate;
+}
+
+
+@keyframes pinGlow {
+    0% { box-shadow: 0 0 0px rgba(255, 215, 0, 0); }
+    100% { box-shadow: 0 0 8px rgba(255, 215, 0, 0.4); }
+}
+
+/* ✨ Empty State Container ✨ */
+.empty-state {
+    text-align: center;
+    padding: 2rem;
+    margin: 2rem auto;
+    max-width: 400px;
+    background: rgba(255, 255, 255, 0.7);
+    border-radius: 20px;
+    border: 2px dashed #ffb6c1;
+    position: relative;
+    animation: floatUp 2s ease infinite alternate;
+}
+
+/* 🎀 Empty State Text */
+.empty-state p {
+    font-size: 1.2rem;
+    color: #d14d8b;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* 🌸 Decorative Elements */
+.empty-state::before,
+.empty-state::after {
+    content: "";
+    position: absolute;
+    background-repeat: no-repeat;
+    opacity: 0.2;
+}
+
+.empty-state::before {
+    width: 60px;
+    height: 60px;
+    top: -15px;
+    left: -15px;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="%23ff69b4"><path d="M50 30c-15 0-20 15-10 25s25 10 25-10S70 30 50 30z"/></svg>');
+}
+
+.empty-state::after {
+    width: 40px;
+    height: 40px;
+    bottom: -10px;
+    right: -10px;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="%23ff8fab"><circle cx="50" cy="50" r="40"/></svg>');
+}
+
+/* 🎈 Animation */
+@keyframes floatUp {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-10px); }
+}
+
+/* ✏️ Custom Emoji Styling */
+.empty-state p::after {
+    content: "";
+    display: inline-block;
+    margin-left: 8px;
+    animation: bounce 1s ease infinite;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-5px); }
+}
+
+.note-card.pinned {
+    position: relative;
+}
+
+.note-card.pinned::after {
+    content: "";
+    position: absolute;
+    top: -5px;
+    right: 10px;
+    width: 15px;
+    height: 25px;
+    background: rgba(0,0,0,0.05);
+    transform: rotate(10deg);
+    border-radius: 0 0 5px 5px;
+}
+
+
+
+.note-actions button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.3rem;
+    padding: 5px;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.note-actions button:hover {
+    background-color: #ffebf1;
+    transform: scale(1.2);
+}
+
+.note-actions button:first-child {
+    color: #ff69b4;
+}
+
+.note-actions button:last-child {
+    color: #ff8fab;
+}
+
+/* 🍬/ Responsive Design */
+@media (max-width: 600px) {
+    main {
+        margin: 1rem;
+        padding: 1.5rem;
+    }
+
+    .note-title {
+        font-size: 1.5rem;
+    }
+}
+
+/* 🎀 Note Title Input - Princess Edition 🎀 */
+input[placeholder="Note Title"] {
+    width: 100%;
+    padding: 14px 20px;
+    font-size: 1.2rem;
+    border: 2px solid #ffb6c1;
+    border-radius: 15px;
+    background-color: rgba(255, 255, 255, 0.9);
+    color: #d14d8b;
+    box-shadow:
+            0 2px 10px rgba(255, 182, 193, 0.2),
+            inset 0 1px 3px rgba(255, 182, 193, 0.1);
+    transition: all 0.3s ease;
+    margin-bottom: 1rem;
+}
+
+input[placeholder="Note Title"]::placeholder {
+    color: #ffb6c1;
+    font-style: italic;
+    opacity: 0.8;
+}
+
+input[placeholder="Note Title"]:focus {
+    outline: none;
+    border-color: #ff69b4;
+    box-shadow:
+            0 0 0 3px rgba(255, 105, 180, 0.2),
+            0 4px 15px rgba(255, 182, 193, 0.3);
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23ff69b4" width="20" height="20"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/><path d="M12 17l1.41-1.41L16 17l-1.41-1.41L16 14l-1.41-1.41L12 14l-1.41-1.41L8 14l1.41 1.41L8 17l2.59-2.59z"/></svg>');
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+    background-size: 20px;
+    padding-right: 45px;
+}
+
+/* ✨ Animated Underline Effect ✨ */
+.input-title-container {
+    position: relative;
+    margin-bottom: 1.5rem;
+}
+
+.input-title-container::after {
+    content: "";
+    position: absolute;
+    bottom: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #ff69b4, #ff8fab);
+    transition: width 0.3s ease;
+}
+
+input[placeholder="Note Title"]:focus ~ .input-title-container::after {
+    width: 80%;
+}
+
+/* 🧸 Floating Teddy Bear Background */
+body {
+    position: relative;
+    overflow-x: hidden;
+    background-color: #fff !important; /* Keep white bg */
+}
+
+/* Color Picker Styles */
+.color-picker {
+    display: flex;
+    gap: 8px;
+    margin: 10px 0;
+}
+
+.color-option {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 2px solid white;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.color-option:hover {
+    transform: scale(1.1);
+}
+
+/* Note Card Color Adaptation */
+.note-card {
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.note-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+            to bottom right,
+            rgba(255,255,255,0.3) 0%,
+            rgba(255,255,255,0) 60%
+    );
+    pointer-events: none;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    background-image:
+            url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="%23ffd6e7" opacity="0.2"><path d="M50 15c-10 0-15 5-15 15 0 5 2 8 5 10-3 2-5 5-5 10 0 10 5 15 15 15s15-5 15-15c0-5-2-8-5-10 3-2 5-5 5-10 0-10-5-15-15-15zm0 5c5 0 10 5 10 10 0 2-1 5-3 7-1-1-3-2-7-2s-6 1-7 2c-2-2-3-5-3-7 0-5 5-10 10-10z"/></svg>'),
+            url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="%23ffb6c1" opacity="0.15"><path d="M50 20c-15 0-20 5-20 20 0 10 5 15 10 15 0 10 5 15 10 15s10-5 10-15c5 0 10-5 10-15 0-15-5-20-20-20z"/></svg>');
+    background-repeat: no-repeat;
+    background-size: 80px, 60px;
+    animation:
+            floatTeddy 25s linear infinite,
+            floatHeart 20s linear infinite reverse;
+    z-index: -1;
+}
+
+/* 🎀 Floating Animation */
+@keyframes floatTeddy {
+    0% { background-position: 10% 20%, 90% 80%; }
+    50% { background-position: 90% 40%, 20% 60%; }
+    100% { background-position: 10% 20%, 90% 80%; }
+}
+
+@keyframes floatHeart {
+    0% { background-position: 5% 90%, 95% 10%; }
+    50% { background-position: 95% 50%, 5% 30%; }
+    100% { background-position: 5% 90%, 95% 10%; }
+}
